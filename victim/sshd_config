@@ -1,0 +1,6 @@
+PasswordAuthentication yes
+PermitRootLogin no
+MaxAuthTries 10
+SyslogFacility AUTH
+LogLevel INFO
+AddressFamily inet

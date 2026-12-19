@@ -1,0 +1,10 @@
+Dec 19 10:01:00 victim sshd[11]: Failed password for operador from 172.28.0.66 port 40001 ssh2
+Dec 19 10:02:00 victim sshd[12]: Failed password for operador from 172.28.0.66 port 40002 ssh2
+Dec 19 10:03:00 victim sshd[13]: Failed password for operador from 172.28.0.66 port 40003 ssh2
+Dec 19 10:04:00 victim sshd[14]: Failed password for operador from 172.28.0.66 port 40004 ssh2
+Dec 19 10:05:00 victim sshd[15]: Failed password for operador from 172.28.0.66 port 40005 ssh2
+Dec 19 10:06:00 victim sshd[16]: Failed password for operador from 172.28.0.66 port 40006 ssh2
+Dec 19 10:07:00 victim sshd[17]: Failed password for operador from 172.28.0.66 port 40007 ssh2
+Dec 19 10:08:00 victim sshd[18]: Failed password for operador from 172.28.0.66 port 40008 ssh2
+Dec 19 10:09:00 victim sshd[19]: Failed password for operador from 172.28.0.66 port 40009 ssh2
+Dec 19 10:09:30 victim sshd[200]: Accepted password for operador from 172.28.0.66 port 40100 ssh2

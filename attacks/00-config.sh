@@ -1,0 +1,3 @@
+VICTIM=172.28.0.10
+NET=172.28.0.0/24
+WORDLISTS=/attacks/wordlists
